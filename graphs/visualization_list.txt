@@ -1,0 +1,26 @@
+# Aadhaar Data Analysis Visualizations
+
+This folder contains 20 individual visualizations created from the Aadhaar data analysis:
+
+1. time_series_biometric_enrollments.png - Time series of biometric enrollments by age group
+2. demo_vs_bio_comparison_5_17.png - Demographic vs Biometric comparison for 5-17 age group
+3. enrollment_distribution_pie_chart.png - Enrollment distribution across all age groups
+4. top_15_states_total_enrollments.png - State-wise total enrollments (horizontal bar chart)
+5. age_group_trends_demographics_area_chart.png - Age group trends in demographics over time (area chart)
+6. ratio_biometrics_to_enrollments_5_17_scatter.png - Ratio of biometrics to enrollments for 5-17 age (scatter plot)
+7. state_wise_adult_enrollments_clustered_bar.png - State-wise comparison of adult enrollments (clustered bar chart)
+8. coverage_rates_by_state.png - Coverage rates by state
+9. monthly_trends_top_5_states.png - Monthly trends for top 5 states
+10. correlation_matrix_heatmap.png - Correlation matrix of key metrics
+11. age_groups_distribution_box_plot.png - Distribution of age groups (box plot)
+12. distribution_total_enrollments_by_state_histogram.png - Distribution of total enrollments by state (histogram)
+13. coverage_rates_violin_plot.png - Distribution of coverage rates (violin plot)
+14. geographic_distribution_top_20_states.png - Geographic distribution visualization (top 20 states)
+15. total_enrollments_over_time.png - Time series decomposition for total enrollments
+16. outlier_detection_age_groups.png - Outlier detection for age groups
+17. coverage_rates_comparison.png - Average coverage rates comparison
+18. age_group_composition_by_state.png - Age group composition by state (stacked bar chart)
+19. pairwise_relationship_age5_17_vs_bio.png - Pairwise relationship: Age 5-17 vs Bio Age 5-17
+20. monthly_trends_top_5_states_index_based.png - Monthly variation by state for top 5 states
+
+Each visualization represents a different aspect of the Aadhaar enrollment data analysis as requested.

@@ -1,0 +1,20 @@
+{
+  "name": "AdhaarVault",
+  "version": "1.0.0",
+  "description": "Aadhaar Graph Intelligence Gallery 2025",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "aadhaar",
+    "india",
+    "identity",
+    "data-visualization",
+    "analytics",
+    "RescueVault",
+    "AdhaarVault"
+  ],
+  "author": "RescueVault",
+  "license": "MIT"
+}

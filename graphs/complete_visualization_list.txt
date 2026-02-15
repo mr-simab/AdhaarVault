@@ -1,0 +1,41 @@
+# Complete Aadhaar Data Analysis Visualizations
+
+This folder contains 30 individual visualizations created from the Aadhaar data analysis:
+
+## Core Visualizations (Original 20):
+
+1. time_series_biometric_enrollments.png - Time series of biometric enrollments by age group
+2. demo_vs_bio_comparison_5_17.png - Demographic vs Biometric comparison for 5-17 age group
+3. enrollment_distribution_pie_chart.png - Enrollment distribution across all age groups
+4. top_15_states_total_enrollments.png - State-wise total enrollments (horizontal bar chart)
+5. age_group_trends_demographics_area_chart.png - Age group trends in demographics over time (area chart)
+6. ratio_biometrics_to_enrollments_5_17_scatter.png - Ratio of biometrics to enrollments for 5-17 age (scatter plot)
+7. state_wise_adult_enrollments_clustered_bar.png - State-wise comparison of adult enrollments (clustered bar chart)
+8. coverage_rates_by_state.png - Coverage rates by state
+9. monthly_trends_top_5_states.png - Monthly trends for top 5 states
+10. age_group_composition_by_state.png - Age group composition by state (stacked bar chart)
+11. correlation_matrix_heatmap.png - Correlation matrix of key metrics
+12. age_groups_distribution_box_plot.png - Distribution of age groups (box plot)
+13. distribution_total_enrollments_by_state_histogram.png - Distribution of total enrollments by state (histogram)
+14. coverage_rates_violin_plot.png - Distribution of coverage rates (violin plot)
+15. pairwise_relationship_age5_17_vs_bio.png - Pairwise relationship: Age 5-17 vs Bio Age 5-17
+16. geographic_distribution_top_20_states.png - Geographic distribution visualization (top 20 states)
+17. total_enrollments_over_time.png - Time series decomposition for total enrollments
+18. outlier_detection_age_groups.png - Outlier detection for age groups
+19. coverage_rates_comparison.png - Average coverage rates comparison
+20. monthly_trends_top_5_states_index_based.png - Monthly variation by state for top 5 states
+
+## Extended Visualizations (Additional 10):
+
+21. pincode_level_enrollment_young_children_bubble.png - Pincode-level enrollment for young children (bubble chart)
+22. cross_dataset_adult_age_metrics_radar.png - Cross-dataset adult age metrics (radar chart simulation)
+23. overall_enrollment_funnel_by_age.png - Overall enrollment funnel by age (bar chart - funnel simulation)
+24. bio_age_5_17_by_state.png - Distribution of bio_age_5_17 by state
+25. bio_age_17_by_state.png - Distribution of bio_age_17_ by state
+26. demo_age_5_17_by_state.png - Distribution of demo_age_5_17 by state
+27. demo_age_17_by_state.png - Distribution of demo_age_17_ by state
+28. monthly_trends_bio_age_5_17.png - Monthly trends for bio_age_5_17
+29. monthly_trends_bio_age_17.png - Monthly trends for bio_age_17_
+30. combined_monthly_trends_bio_metrics.png - Combined monthly trends for all bio metrics
+
+Each visualization represents a different aspect of the Aadhaar enrollment data analysis as requested.

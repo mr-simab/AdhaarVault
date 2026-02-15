@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdhaarVault: Aadhaar Graph Intelligence Gallery 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- AdhaarVault: Aadhaar Graph Intelligence Gallery 2025 | By: RescueVault -->
+    <!-- Meet Members: Mr.Ashutosh, Mr.Simanchala, Mr.Soumya -->
+    
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Filter Insights</h3>
+            <p class="sidebar-note">Select filters to view relevant graphs and contextualized insights</p>
+        </div>
+
+        <div class="filter-group">
+            <label>Theme:</label>
+            <div class="filter-buttons">
+                <button class="filter-btn" data-filter="theme" data-value="all">All Themes</button>
+                <button class="filter-btn" data-filter="theme" data-value="enrollment">Enrollment</button>
+                <button class="filter-btn" data-filter="theme" data-value="lifecycle">Lifecycle</button>
+                <button class="filter-btn" data-filter="theme" data-value="inclusion">Inclusion</button>
+                <button class="filter-btn" data-filter="theme" data-value="quality">Data Quality</button>
+                <button class="filter-btn" data-filter="theme" data-value="operations">Operations</button>
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <label>Age Group Focus:</label>
+            <div class="filter-buttons">
+                <button class="filter-btn" data-filter="agegroup" data-value="all">All Ages</button>
+                <button class="filter-btn" data-filter="agegroup" data-value="0-5">0–5 Years</button>
+                <button class="filter-btn" data-filter="agegroup" data-value="5-17">5–17 Years</button>
+                <button class="filter-btn" data-filter="agegroup" data-value="18+">18+ Years</button>
+            </div>
+        </div>
+
+        <div class="team-credit">
+            <p><strong>By:</strong> RescueVault</p>
+        </div>
+
+        <button id="reset-filters" class="reset-btn">Reset All Filters</button>
+    </aside>
+
+    <!-- SIDEBAR TOGGLE BUTTON -->
+    <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+        <div class="hamburger-icon">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+    </button>
+
+    <!-- THEME TOGGLE BUTTON -->
+    <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle dark/light mode">
+        🌙 Dark
+    </button>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <!-- LANDING SECTION -->
+        <section id="landing" class="landing">
+            <div class="landing-content">
+                <h1>AdhaarVault:<br>Aadhaar Graph Intelligence Gallery 2025</h1>
+                <p class="landing-subtitle">An evidence-based diagnostic of India's identity infrastructure</p>
+                <p class="landing-explanation">UIDAI publishes enrollment data regularly, but does not publish
+                    system-level diagnostics. This project analyzed 30 public data points to derive the real operational
+                    challenges facing Aadhaar. The findings indicate saturation, not growth—and a mismatch between
+                    organizational models and operational reality.</p>
+            </div>
+        </section>
+
+        <!-- GRAPH INTELLIGENCE GALLERY -->
+        <section id="gallery" class="gallery">
+            <h2>Graph Intelligence Gallery</h2>
+            <p class="gallery-intro">30 data-driven insights. Each graph provides: <strong>Observation. Reason. Impact. Recommendation.</strong></p>
+
+            <div id="graphs-container" class="graphs-container">
+                <!-- Graphs will be populated by JavaScript -->
+            </div>
+            <div id="no-results-message" class="no-results-message" style="display: none;">
+                <div class="no-results-content">
+                    <h3>No results found</h3>
+                    <p>No graphs match the current filter combination. Try adjusting your filters to see results.</p>
+                    <button id="clear-filters-btn" class="clear-filters-btn">Clear all filters</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- DATA QUALITY & LIMITATIONS -->
+        <section id="limitations" class="limitations">
+            <h2>Data Quality & Limitations</h2>
+            <p class="limitations-intro">Transparency matters. Here is how inferences were made and where limitations
+                exist:</p>
+
+            <div class="limitation-item">
+                <h3>Observed vs. Inferred vs. Derived</h3>
+                <p><strong>Observed:</strong> Data directly visible in UIDAI public reports. No interpretation.</p>
+                <p><strong>Derived:</strong> Calculated from multiple data points (e.g., rate of change, ratios).</p>
+                <p><strong>Inferred:</strong> Pattern-based interpretation grounded in data but extrapolated. Marked
+                    clearly for skepticism.</p>
+            </div>
+
+            <div class="limitation-item">
+                <h3>Known Data Gaps</h3>
+                <ul>
+                    <li>Enrollment centers are reported as totals, not by utilization type (mobile vs. fixed).</li>
+                    <li>Demographic data is Census-based; migration and informal populations are undercounted.</li>
+                    <li>Update workflows are not separately tracked from enrollment pipelines.</li>
+                    <li>Service denial reasons are not publicly disaggregated (technical vs. biometric vs.
+                        deduplication).</li>
+                    <li>Regional coverage data lacks granularity below state level.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- WHAT SHOULD CHANGE -->
+        <section id="recommendations" class="recommendations">
+            <h2>What Should Change</h2>
+            <p class="recommendations-intro">Based on the 30 graphs, here are the top findings and recommendations for
+                the next 12 months:</p>
+
+            <div class="recommendation-block">
+                <h3>Top 5 Problems Discovered</h3>
+                <ol class="problem-list">
+                    <li><strong>Enrollment Concentration:</strong> 50%+ of annual volume occurs in January.
+                        Infrastructure, staffing, and data quality all suffer from boom-bust cycles.</li>
+                    <li><strong>Saturation Mismatch:</strong> System is organized for growth, but growth has stopped.
+                        Planning metrics, resource allocation, and success measures are still enrollment-focused.</li>
+                    <li><strong>Lifecycle Underplanning:</strong> Updates are treated as afterthoughts. Child biometric
+                        degradation and refresh cycles are not institutionalized.</li>
+                    <li><strong>Inclusion Gaps:</strong> Rural, Northeast, and female populations face persistent access
+                        and completion barriers. Fixed infrastructure does not serve low-density regions.</li>
+                    <li><strong>Data Quality Erosion:</strong> Coverage claims exceed 100%. Duplicates persist.
+                        Demographic forecasting has failed. Deduplication is incomplete and opaque.</li>
+                </ol>
+            </div>
+
+            <div class="recommendation-block">
+                <h3>Top 5 Recommended Actions (Next 12 Months)</h3>
+                <ol class="action-list">
+                    <li><strong>Publish a System Health Dashboard:</strong> Monthly tracking of data quality, update
+                        completion, service denial rates, and regional coverage. Make diagnostics public, not enrollment
+                        counts.</li>
+                    <li><strong>Pilot Year-Round Enrollment:</strong> Test continuous enrollment in 3–5 states. Measure
+                        cost per enrollment, data quality, and staff retention vs. campaign baseline.</li>
+                    <li><strong>Delink Updates from Enrollments:</strong> Create a separate lifecycle update pipeline.
+                        Pilot mandatory updates at ages 5, 10, 15. Measure compliance and authentication accuracy gains.
+                    </li>
+                    <li><strong>Expand Mobile-First Rural Access:</strong> Shift rural capacity from fixed to mobile
+                        units. Target Northeast and low-coverage districts. Measure cost and coverage outcomes.</li>
+                    <li><strong>Conduct Census-Aadhaar Reconciliation:</strong> Systematically address coverage claims
+                        >100%. Publish reconciliation methodology and findings. Rebuild credibility of official metrics.
+                    </li>
+                </ol>
+            </div>
+
+            <div class="recommendation-block">
+                <h3>Top 5 Metrics UIDAI Should Track (Monthly)</h3>
+                <ol class="metric-list">
+                    <li><strong>Data Integrity Index:</strong> Coverage rate after deduplication. Reconciliation with
+                        Census. Forecast error margin.</li>
+                    <li><strong>Update Completion Rate:</strong> % of children with current biometrics by age cohort.
+                        Update compliance by state.</li>
+                    <li><strong>Service Denial Rate:</strong> Authentication failures disaggregated by reason
+                        (technical, biometric, duplicate). Regional variation.</li>
+                    <li><strong>Enrollment Center Utilization:</strong> Cost per enrollment by center type (mobile vs.
+                        fixed). Seasonal variance. Staff cost per transaction.</li>
+                    <li><strong>Inclusion Coverage:</strong> Disaggregated by region (Northeast, rural), gender, age,
+                        and population group. Trend over 12 months.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- CORE THESIS -->
+        <section id="thesis" class="thesis">
+            <h2>The Core Thesis</h2>
+            <p class="thesis-statement">
+                <strong>Aadhaar has transitioned from a mass enrollment system into a saturated identity infrastructure,
+                    but its planning, metrics, and operational models have not adapted. This mismatch creates
+                    inefficiency, exclusion, and data quality risks.</strong>
+            </p>
+            <p class="thesis-detail">
+                The 30 graphs in this gallery provide evidence for each dimension of this thesis. The system is
+                optimized for growth that has ended. Data claims exceed reality. Infrastructure is idle most of the
+                year, then overwhelmed in campaigns. Updates are deferred and biometric degradation is ignored. Rural
+                and vulnerable populations depend on seasonal initiatives for access. And system health diagnostics—the
+                metrics that matter—are not being tracked or published.
+            </p>
+            <p class="thesis-detail">
+                The problem is not that Aadhaar failed as an enrollment system. It succeeded remarkably. But success
+                creates a new challenge: What does a saturated identity system look like operationally? How should it
+                evolve? What should be measured? Who should access it? And how can equity be sustained when growth is no
+                longer a driver?
+            </p>
+            <p class="thesis-detail">
+                This gallery is an invitation to answer those questions with data, not assumptions.
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-branding">
+                <h3 class="footer-title">AdhaarVault</h3>
+                <p class="footer-subtitle">Aadhaar Graph Intelligence Gallery 2025</p>
+                <p class="footer-credit">By: RescueVault</p>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-content">
+                <p>Data source: UIDAI public reports and official publications</p>
+                <p>This is a static, analytical prototype. All graphs are static images. No live data is claimed.</p>
+            </div>
+
+            <div class="footer-team">
+                <p class="footer-team-label">Team:</p>
+                <p class="footer-team-members">Mr. Ashutosh &nbsp;•&nbsp; Mr. Simanchala &nbsp;•&nbsp; Mr. Soumya</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

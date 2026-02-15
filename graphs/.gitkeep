@@ -1,0 +1,34 @@
+# Place all 30 graph image files (PNG/JPEG) in this folder
+# File names must match exactly as referenced in script.js
+
+# Expected files:
+# 1. total_enrollments_over_time.png
+# 2. monthly_trends_top_5_states.png
+# 3. age_group_composition_by_state.png
+# 4. bio_age_5_17_by_state.png
+# 5. age_group_trends_demographics_area_chart.png
+# 6. state_wise_adult_enrollments_clustered_bar.png
+# 7. combined_monthly_trends_bio_metrics.png
+# 8. monthly_trends_bio_age_5_17.png
+# 9. monthly_trends_bio_age_17.png
+# 10. geographic_distribution_top_20_states.png
+# 11. top_15_states_total_enrollments.png
+# 12. coverage_rates_by_state.png
+# 13. age_groups_distribution_box_plot.png
+# 14. demo_age_5_17_by_state.png
+# 15. coverage_rates_comparison.png
+# 16. coverage_rates_violin_plot.png
+# 17. enrollment_distribution_pie_chart.png
+# 18. distribution_total_enrollments_by_state_histogram.png
+# 19. outlier_detection_age_groups.png
+# 20. correlation_matrix_heatmap.png
+# 21. cross_dataset_adult_age_metrics_radar.png
+# 22. pairwise_relationship_age5_17_vs_bio.png
+# 23. ratio_biometrics_to_enrollments_5_17_scatter.png
+# 24. overall_enrollment_funnel_by_age.png
+# 25. time_series_biometric_enrollments.png
+# 26. bio_age_17_by_state.png
+# 27. demo_age_17_by_state.png
+# 28. pincode_level_enrollment_young_children_bubble.png
+# 29. demo_vs_bio_comparison_5_17.png
+# 30. monthly_trends_top_5_states_index_based.png
